@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-archive-avi version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly target="$directory/sample-archive-avi.so"
+readonly target="$directory/archive-avi.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/archive-avi-$version-native-installer.run"
 work=$(mktemp -d)
