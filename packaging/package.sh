@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 umask 022
 readonly repository='Archive-AVI' module='archive-avi.so'
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly package="infiltrator-archive-avi"
+readonly package="archive-avi"
 readonly common='6c8afb0a16d3aa74ee05d486f06afc63dd8b8ecf'
 profile=${1:?expected profile}
 output=${2:?expected output directory}
